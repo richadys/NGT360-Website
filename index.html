@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NGT 360 | Empowering Global Digital Leaders</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome for WhatsApp Icon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<header>
+    <nav>
+        <img src="B1.jpeg" class="logo" alt="NGT 360 Logo">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#mission">Mission</a></li>
+            <li><a href="vision.html">Vision</a></li>
+            <li><a href="services.html">Programs</a></li>
+            <li><a href="founder.html">Programs</a></li>
+            <li><a href="#tech">Technology</a></li>
+            <li><a href="#crypto">Market</a></li>
+            <li><a href="#" onclick="openLogin()">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Empowering African & Global Youth To Compete In The Digital Economy</h1>
+
+        <p>
+            NGT 360 equips young leaders with world-class technology skills, 
+            innovation mindset, and digital intelligence needed to thrive 
+            in the international tech ecosystem.
+        </p>
+
+        <div class="hero-buttons">
+
+            <!-- WhatsApp Join Button -->
+            <a href="https://chat.whatsapp.com/IAfdM8NT9Kq346Nsz3heHw"
+               target="_blank"
+               class="primary-btn">
+               <i class="fa-brands fa-whatsapp"></i>
+               Join The Movement
+            </a>
+
+            <!-- Explore Button -->
+            <a href="#mission" class="outline-btn">
+                Explore Programs
+            </a>
+
+        </div>
+    </div>
+</header>
+
+<!-- MISSION SECTION -->
+<section id="mission" class="reveal">
+    <div class="mission-container">
+        <h2>Our Mission</h2>
+
+        <p class="mission-text">
+            NGT 360 empowers African and global youth to master technology, 
+            drive innovation, and compete boldly in the international digital economy 
+            across every field of tech.
+        </p>
+
+        <p class="mission-tagline">
+            Empowering Youth. Advancing Africa. Competing Globally.
+        </p>
+    </div>
+</section>
+
+<!-- TECH -->
+<section id="tech" class="reveal">
+    <h2>Our Core Technology Focus</h2>
+    <div class="grid">
+        <div>Artificial Intelligence</div>
+        <div>Web3 & Blockchain</div>
+        <div>Cybersecurity</div>
+        <div>Data Science & Analytics</div>
+        <div>Algorithmic & Digital Trading</div>
+        <div>Automation & Emerging Tech</div>
+    </div>
+</section>
+
+<!-- CRYPTO LIVE -->
+<section id="crypto" class="reveal">
+    <h2>Live Digital Asset Market</h2>
+    <div class="crypto-box">
+        <p>Bitcoin (BTC): <span id="btc"></span></p>
+        <p>Ethereum (ETH): <span id="eth"></span></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 NGT 360 | Empowering The Next Generation Of Digital Leaders</p>
+</footer>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <h3>Member Login</h3>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <button onclick="closeLogin()">Login</button>
+    </div>
+</div>
+
+<!-- CHATBOT -->
+<div class="chatbot" onclick="toggleChat()">
+    💬
+</div>
+
+<div id="chatBox" class="chat-box">
+    <p><strong>NGT AI:</strong> Welcome to NGT 360. How can we empower your digital journey today?</p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
